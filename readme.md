@@ -15,11 +15,11 @@
 
 ## How to run ? 
 
-``bash
+```bash
  pip install -r requirement.txt 
  <!--other steps idont know yet -->
  <!-- I dont know yet -->
-``
+```
 
 
 # ⚙️Tech stack
